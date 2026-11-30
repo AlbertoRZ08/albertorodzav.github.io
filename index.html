@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio de Datos | Jose Alberto Rodriguez Zavaleta</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+  <!-- Navegación -->
+  <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+      <span class="font-bold text-lg tracking-tight text-slate-900">Jose Alberto Rodriguez Zavaleta</span>
+      <div class="space-x-6 text-sm font-medium text-slate-600">
+        <a href="#dashboards" class="hover:text-blue-600">Dashboards</a>
+        <a href="#skills" class="hover:text-blue-600">Habilidades</a>
+        <a href="#cv" class="hover:text-blue-600">Currículum</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="max-w-5xl mx-auto px-6 py-16">
+    <p class="text-sm font-semibold uppercase tracking-wider text-blue-600">Data Analyst & Data Scientist</p>
+    <p class="mt-4 max-w-2xl text-lg text-slate-600">
+      En formacion sobre análisis estadístico, modelado predictivo con Python, y desarrollo de dashboards en Power BI, Tableau y Looker Studio (Data Studio).
+    </p>
+    <div class="mt-8 flex flex-wrap gap-4">
+      <a href="assets/CV.pdf" download class="px-5 py-3 bg-blue-600 text-white font-medium rounded-lg hover:bg-blue-700">
+        Descargar CV (PDF)
+      </a>
+      <a href="https://github.com/AlbertoRZ08" target="_blank" class="px-5 py-3 bg-white border border-slate-300 text-slate-700 font-medium rounded-lg hover:bg-slate-100">
+        GitHub
+      </a>
+      <a href="https://linkedin.com/in/... target="_blank" class="px-5 py-3 bg-white border border-slate-300 text-slate-700 font-medium rounded-lg hover:bg-slate-100">
+        LinkedIn
+      </a>
+    </div>
+  </header>
+
+  <!-- Dashboards -->
+  <section id="dashboards" class="max-w-5xl mx-auto px-6 py-12">
+    <h2 class="text-2xl font-bold text-slate-900 mb-8">Dashboards y Proyectos</h2>
+
+    <article class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden mb-10">
+      <div class="p-6">
+        <div class="flex flex-wrap justify-between items-start gap-4">
+          <div>
+            <h3 class="text-xl font-bold text-slate-900">Análisis de la distribución de docentes en México</h3>
+            <p class="mt-1 text-slate-600">Integración de múltiples tablas demográficas y salariales para identificar brechas por región, jornada y nivel educativo.</p>
+          </div>
+          <a href="https://github.com/tu-usuario/proyecto" target="_blank" class="text-sm font-semibold text-blue-600 hover:underline">
+            Ver código / documentación →
+          </a>
+        </div>
+        <div class="mt-4 flex flex-wrap gap-2 text-xs font-medium">
+          <span class="px-2.5 py-1 bg-amber-100 text-amber-800 rounded">Power BI</span>
+          <span class="px-2.5 py-1 bg-blue-100 text-blue-800 rounded">Power Query</span>
+          <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded">Modelado Relacional</span>
+        </div>
+      </div>
+
+      <!-- Contenedor responsivo 16:9 para el dashboard -->
+      <div class="relative w-full pt-[56.25%] bg-slate-100 border-t border-slate-200">
+        <iframe
+          src="https://app.powerbi.com/reportEmbed?reportId=01a0e39b-89f5-466e-8a0e-dbf2030f6fad&autoAuth=true&ctid=3ae3c7c7-ea51-46de-9540-12f4110eac9b&actionBarEnabled=true"
+          class="absolute inset-0 w-full h-full border-0"
+          allowfullscreen="true">
+        </iframe>
+      </div>
+    </article>
+  </section>
+
+  <!-- Habilidades -->
+  <section id="skills" class="max-w-5xl mx-auto px-6 py-12 border-t border-slate-200">
+    <h2 class="text-2xl font-bold text-slate-900 mb-6">Stack Técnico</h2>
+    <div class="grid sm:grid-cols-3 gap-6">
+      <div class="bg-white p-5 rounded-lg border border-slate-200">
+        <h3 class="font-bold text-slate-900">BI y Visualización</h3>
+        <p class="mt-2 text-sm text-slate-600">Power BI, Power Query (M), DAX, Data Studio, Tableu, Streamlit, Plotly, Matplotlib.</p>
+      </div>
+      <div class="bg-white p-5 rounded-lg border border-slate-200">
+        <h3 class="font-bold text-slate-900">Programación y ML</h3>
+        <p class="mt-2 text-sm text-slate-600">Python (Pandas, NumPy, Scikit-Learn, LightGBM, XGBoost), SQL.</p>
+      </div>
+      <div class="bg-white p-5 rounded-lg border border-slate-200">
+        <h3 class="font-bold text-slate-900">Entorno y Control</h3>
+        <p class="mt-2 text-sm text-slate-600">Git, GitHub, Linux / WSL, Jupyter Notebooks, Conda.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Currículum -->
+  <section id="cv" class="max-w-5xl mx-auto px-6 py-12 border-t border-slate-200">
+    <div class="flex justify-between items-center mb-6">
+      <h2 class="text-2xl font-bold text-slate-900">Currículum Vitae</h2>
+      <a href="assets/CV.pdf" download class="text-sm font-semibold text-blue-600 hover:underline">
+        Descargar PDF →
+      </a>
+    </div>
+    <iframe src="assets/CV.pdf" class="w-full h-[650px] rounded-lg border border-slate-300 bg-white"></iframe>
+  </section>
+
+  <footer class="max-w-5xl mx-auto px-6 py-8 text-center text-sm text-slate-500 border-t border-slate-200">
+    Contacto: alberto_rodzav08@hotmail.com
+  </footer>
+
+</body>
+</html>
