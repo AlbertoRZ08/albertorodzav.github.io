@@ -1,68 +1,76 @@
 <!DOCTYPE html>
-<html lang="es" class="scroll-smooth">
+<html lang="es" class="scroll-smooth dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Portafolio de Datos | Jose Alberto Rodriguez Zavaleta</title>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+<body class="bg-slate-950 text-slate-200 font-sans antialiased selection:bg-blue-500 selection:text-white">
 
   <!-- Navegación -->
-  <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
-    <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
-      <span class="font-bold text-lg tracking-tight text-slate-900">Jose Alberto Rodriguez Zavaleta</span>
-      <div class="space-x-6 text-sm font-medium text-slate-600">
-        <a href="#dashboards" class="hover:text-blue-600">Dashboards</a>
-        <a href="#skills" class="hover:text-blue-600">Habilidades</a>
-        <a href="#cv" class="hover:text-blue-600">Currículum</a>
+  <nav class="sticky top-0 z-50 bg-slate-950/85 backdrop-blur border-b border-slate-800">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <span class="font-bold text-lg tracking-tight text-slate-100">Jose Alberto Rodriguez Zavaleta</span>
+      <div class="space-x-6 text-sm font-medium text-slate-400">
+        <a href="#dashboards" class="hover:text-blue-400 transition-colors">Dashboards</a>
+        <a href="#skills" class="hover:text-blue-400 transition-colors">Habilidades</a>
+        <a href="#cv" class="hover:text-blue-400 transition-colors">Currículum</a>
       </div>
     </div>
   </nav>
 
   <!-- Hero -->
-  <header class="max-w-5xl mx-auto px-6 py-16">
-    <p class="text-sm font-semibold uppercase tracking-wider text-blue-600">Data Analyst & Data Scientist</p>
-    <p class="mt-4 max-w-2xl text-lg text-slate-600">
-      En formacion sobre análisis estadístico, modelado predictivo con Python, y desarrollo de dashboards en Power BI, Tableau y Looker Studio (Data Studio).
+  <header class="max-w-6xl mx-auto px-6 py-16">
+    <p class="text-sm font-semibold uppercase tracking-wider text-blue-400">Data Analyst & Data Scientist</p>
+    <h1 class="mt-2 text-3xl sm:text-5xl font-extrabold text-slate-100 tracking-tight">
+      Análisis estadístico, modelado predictivo y visualización de datos.
+    </h1>
+    <p class="mt-4 max-w-2xl text-lg text-slate-400">
+      En formación sobre análisis estadístico, modelado predictivo con Python y desarrollo de dashboards interactivos en Power BI, Tableau y Looker Studio.
     </p>
     <div class="mt-8 flex flex-wrap gap-4">
-      <a href="assets/CV.pdf" download class="px-5 py-3 bg-blue-600 text-white font-medium rounded-lg hover:bg-blue-700">
+      <a href="assets/CV.pdf" download class="px-5 py-3 bg-blue-600 text-white font-medium rounded-lg hover:bg-blue-500 transition-colors shadow-lg shadow-blue-600/20">
         Descargar CV (PDF)
       </a>
-      <a href="https://github.com/AlbertoRZ08" target="_blank" class="px-5 py-3 bg-white border border-slate-300 text-slate-700 font-medium rounded-lg hover:bg-slate-100">
+      <a href="https://github.com/AlbertoRZ08" target="_blank" rel="noopener noreferrer" class="px-5 py-3 bg-slate-900 border border-slate-700 text-slate-200 font-medium rounded-lg hover:bg-slate-800 hover:border-slate-600 transition-colors">
         GitHub
       </a>
-      <a href="https://linkedin.com/in/... target="_blank" class="px-5 py-3 bg-white border border-slate-300 text-slate-700 font-medium rounded-lg hover:bg-slate-100">
+      <a href="https://www.linkedin.com/in/tu-usuario" target="_blank" rel="noopener noreferrer" class="px-5 py-3 bg-slate-900 border border-slate-700 text-slate-200 font-medium rounded-lg hover:bg-slate-800 hover:border-slate-600 transition-colors">
         LinkedIn
       </a>
     </div>
   </header>
 
   <!-- Dashboards -->
-  <section id="dashboards" class="max-w-5xl mx-auto px-6 py-12">
-    <h2 class="text-2xl font-bold text-slate-900 mb-8">Dashboards y Proyectos</h2>
+  <section id="dashboards" class="max-w-6xl mx-auto px-6 py-12 border-t border-slate-800/80">
+    <h2 class="text-2xl font-bold text-slate-100 mb-8">Dashboards y Proyectos</h2>
 
-    <article class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden mb-10">
+    <!-- 1. Dashboard Power BI -->
+    <article class="bg-slate-900 rounded-xl border border-slate-800 shadow-xl overflow-hidden mb-12">
       <div class="p-6">
         <div class="flex flex-wrap justify-between items-start gap-4">
-          <div>
-            <h3 class="text-xl font-bold text-slate-900">Análisis de la distribución de docentes en México</h3>
-            <p class="mt-1 text-slate-600">Integración de múltiples tablas demográficas y salariales para identificar brechas por región, jornada y nivel educativo.</p>
+          <div class="max-w-2xl">
+            <h3 class="text-xl font-bold text-slate-100">Análisis de la distribución de docentes en México (Power BI)</h3>
+            <p class="mt-1 text-slate-400">Integración de múltiples tablas demográficas y salariales (ENOE) para identificar brechas por región, jornada y nivel educativo.</p>
           </div>
-          <a href="https://github.com/tu-usuario/proyecto" target="_blank" class="text-sm font-semibold text-blue-600 hover:underline">
-            Ver código / documentación →
-          </a>
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="https://app.powerbi.com/reportEmbed?reportId=01a0e39b-89f5-466e-8a0e-dbf2030f6fad&autoAuth=true&ctid=3ae3c7c7-ea51-46de-9540-12f4110eac9b" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 bg-blue-600/15 text-blue-300 border border-blue-500/30 rounded-lg text-sm font-medium hover:bg-blue-600/25 transition-colors">
+              Ver pantalla completa ↗
+            </a>
+            <a href="https://github.com/AlbertoRZ08" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 bg-slate-800 text-slate-300 border border-slate-700 rounded-lg text-sm font-medium hover:bg-slate-700 transition-colors">
+              Código →
+            </a>
+          </div>
         </div>
         <div class="mt-4 flex flex-wrap gap-2 text-xs font-medium">
-          <span class="px-2.5 py-1 bg-amber-100 text-amber-800 rounded">Power BI</span>
-          <span class="px-2.5 py-1 bg-blue-100 text-blue-800 rounded">Power Query</span>
-          <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded">Modelado Relacional</span>
+          <span class="px-2.5 py-1 bg-amber-500/10 text-amber-300 border border-amber-500/20 rounded">Power BI</span>
+          <span class="px-2.5 py-1 bg-blue-500/10 text-blue-300 border border-blue-500/20 rounded">Power Query</span>
+          <span class="px-2.5 py-1 bg-slate-800 text-slate-300 border border-slate-700 rounded">DAX & Modelado Relacional</span>
         </div>
       </div>
 
-      <!-- Contenedor responsivo 16:9 para el dashboard -->
-      <div class="relative w-full pt-[56.25%] bg-slate-100 border-t border-slate-200">
+      <div class="relative w-full pt-[56.25%] bg-slate-950 border-t border-slate-800">
         <iframe
           src="https://app.powerbi.com/reportEmbed?reportId=01a0e39b-89f5-466e-8a0e-dbf2030f6fad&autoAuth=true&ctid=3ae3c7c7-ea51-46de-9540-12f4110eac9b&actionBarEnabled=true"
           class="absolute inset-0 w-full h-full border-0"
@@ -70,40 +78,135 @@
         </iframe>
       </div>
     </article>
+
+    <!-- 2. Dashboard Tableau Public (Forzado a versión Escritorio) -->
+    <article class="bg-slate-900 rounded-xl border border-slate-800 shadow-xl overflow-hidden mb-12">
+      <div class="p-6">
+        <div class="flex flex-wrap justify-between items-start gap-4">
+          <div class="max-w-2xl">
+            <h3 class="text-xl font-bold text-slate-100">Exploración Salarial y Demográfica Docente (Tableau Public)</h3>
+            <p class="mt-1 text-slate-400">Visualización interactiva pública sobre escolaridad, distribución geográfica y factores de expansión del sector docente en México.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="https://public.tableau.com/views/DocentesMexico/Dashboard1?:language=es-ES&:display_count=n&:origin=viz_share_link" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 bg-blue-600/15 text-blue-300 border border-blue-500/30 rounded-lg text-sm font-medium hover:bg-blue-600/25 transition-colors">
+              Ver pantalla completa ↗
+            </a>
+            <a href="https://github.com/AlbertoRZ08" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 bg-slate-800 text-slate-300 border border-slate-700 rounded-lg text-sm font-medium hover:bg-slate-700 transition-colors">
+              Repositorio →
+            </a>
+          </div>
+        </div>
+        <div class="mt-4 flex flex-wrap gap-2 text-xs font-medium">
+          <span class="px-2.5 py-1 bg-sky-500/10 text-sky-300 border border-sky-500/20 rounded">Tableau Public</span>
+          <span class="px-2.5 py-1 bg-indigo-500/10 text-indigo-300 border border-indigo-500/20 rounded">Microdatos INEGI (ENOE)</span>
+          <span class="px-2.5 py-1 bg-slate-800 text-slate-300 border border-slate-700 rounded">Vista Escritorio</span>
+        </div>
+      </div>
+
+      <div class="w-full overflow-x-auto bg-white border-t border-slate-800">
+        <div class='tableauPlaceholder' id='viz1796631489464' style='position: relative; min-width: 1000px;'>
+          <noscript>
+            <a href='https://public.tableau.com/views/DocentesMexico/Dashboard1'>
+              <img alt='Dashboard 1' src='https://public.tableau.com/static/images/Do/DocentesMexico/Dashboard1/1_rss.png' style='border: none' />
+            </a>
+          </noscript>
+          <object class='tableauViz' style='display:none;'>
+            <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+            <param name='embed_code_version' value='3' />
+            <param name='site_root' value='' />
+            <param name='name' value='DocentesMexico/Dashboard1' />
+            <param name='tabs' value='no' />
+            <param name='toolbar' value='yes' />
+            <param name='device' value='desktop' />
+            <param name='static_image' value='https://public.tableau.com/static/images/Do/DocentesMexico/Dashboard1/1.png' />
+            <param name='animate_transition' value='yes' />
+            <param name='display_static_image' value='yes' />
+            <param name='display_spinner' value='yes' />
+            <param name='display_overlay' value='yes' />
+            <param name='display_count' value='yes' />
+            <param name='language' value='es-ES' />
+            <param name='filter' value='publish=yes' />
+          </object>
+        </div>
+        <script type='text/javascript'>
+          var divElement = document.getElementById('viz1796631489464');
+          var vizElement = divElement.getElementsByTagName('object')[0];
+          vizElement.style.width = '100%';
+          vizElement.style.minWidth = '1000px';
+          vizElement.style.height = Math.max(divElement.offsetWidth * 0.72, 760) + 'px';
+          var scriptElement = document.createElement('script');
+          scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+          vizElement.parentNode.insertBefore(scriptElement, vizElement);
+        </script>
+      </div>
+    </article>
+
+    <!-- 3. Dashboard Looker Studio -->
+    <article class="bg-slate-900 rounded-xl border border-slate-800 shadow-xl overflow-hidden mb-10">
+      <div class="p-6">
+        <div class="flex flex-wrap justify-between items-start gap-4">
+          <div class="max-w-2xl">
+            <h3 class="text-xl font-bold text-slate-100">Reporte Ejecutivo de Indicadores (Looker Studio)</h3>
+            <p class="mt-1 text-slate-400">Tablero interactivo en la nube diseñado para consulta rápida de métricas clave, filtros dinámicos y comparativas por categoría.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="https://datastudio.google.com:/embed/reporting/95e02028-6cd2-4a4b-9545-1f9a8f140858/page/185EG" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 bg-blue-600/15 text-blue-300 border border-blue-500/30 rounded-lg text-sm font-medium hover:bg-blue-600/25 transition-colors">
+              Ver pantalla completa ↗
+            </a>
+            <a href="https://github.com/AlbertoRZ08" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 bg-slate-800 text-slate-300 border border-slate-700 rounded-lg text-sm font-medium hover:bg-slate-700 transition-colors">
+              Repositorio →
+            </a>
+          </div>
+        </div>
+        <div class="mt-4 flex flex-wrap gap-2 text-xs font-medium">
+          <span class="px-2.5 py-1 bg-emerald-500/10 text-emerald-300 border border-emerald-500/20 rounded">Looker Studio</span>
+          <span class="px-2.5 py-1 bg-teal-500/10 text-teal-300 border border-teal-500/20 rounded">Google Cloud BI</span>
+          <span class="px-2.5 py-1 bg-slate-800 text-slate-300 border border-slate-700 rounded">Reportes Web</span>
+        </div>
+      </div>
+
+      <div class="relative w-full pt-[62.5%] bg-slate-950 border-t border-slate-800">
+        <iframe
+          src="https://lookerstudio.google.com/embed/reporting/95e02028-6cd2-4a4b-9545-1f9a8f140858"
+          class="absolute inset-0 w-full h-full border-0"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </article>
   </section>
 
   <!-- Habilidades -->
-  <section id="skills" class="max-w-5xl mx-auto px-6 py-12 border-t border-slate-200">
-    <h2 class="text-2xl font-bold text-slate-900 mb-6">Stack Técnico</h2>
+  <section id="skills" class="max-w-6xl mx-auto px-6 py-12 border-t border-slate-800/80">
+    <h2 class="text-2xl font-bold text-slate-100 mb-6">Stack Técnico</h2>
     <div class="grid sm:grid-cols-3 gap-6">
-      <div class="bg-white p-5 rounded-lg border border-slate-200">
-        <h3 class="font-bold text-slate-900">BI y Visualización</h3>
-        <p class="mt-2 text-sm text-slate-600">Power BI, Power Query (M), DAX, Data Studio, Tableu, Streamlit, Plotly, Matplotlib.</p>
+      <div class="bg-slate-900 p-5 rounded-xl border border-slate-800">
+        <h3 class="font-bold text-slate-100">BI y Visualización</h3>
+        <p class="mt-2 text-sm text-slate-400">Power BI, Power Query (M), DAX, Looker Studio, Tableau, Streamlit, Plotly, Matplotlib.</p>
       </div>
-      <div class="bg-white p-5 rounded-lg border border-slate-200">
-        <h3 class="font-bold text-slate-900">Programación y ML</h3>
-        <p class="mt-2 text-sm text-slate-600">Python (Pandas, NumPy, Scikit-Learn, LightGBM, XGBoost), SQL.</p>
+      <div class="bg-slate-900 p-5 rounded-xl border border-slate-800">
+        <h3 class="font-bold text-slate-100">Programación y ML</h3>
+        <p class="mt-2 text-sm text-slate-400">Python (Pandas, NumPy, Scikit-Learn, LightGBM, XGBoost, PyTorch), SQL.</p>
       </div>
-      <div class="bg-white p-5 rounded-lg border border-slate-200">
-        <h3 class="font-bold text-slate-900">Entorno y Control</h3>
-        <p class="mt-2 text-sm text-slate-600">Git, GitHub, Linux / WSL, Jupyter Notebooks, Conda.</p>
+      <div class="bg-slate-900 p-5 rounded-xl border border-slate-800">
+        <h3 class="font-bold text-slate-100">Entorno y Control</h3>
+        <p class="mt-2 text-sm text-slate-400">Git, GitHub, Linux / WSL, Jupyter Notebooks, Conda.</p>
       </div>
     </div>
   </section>
 
   <!-- Currículum -->
-  <section id="cv" class="max-w-5xl mx-auto px-6 py-12 border-t border-slate-200">
+  <section id="cv" class="max-w-6xl mx-auto px-6 py-12 border-t border-slate-800/80">
     <div class="flex justify-between items-center mb-6">
-      <h2 class="text-2xl font-bold text-slate-900">Currículum Vitae</h2>
-      <a href="assets/CV.pdf" download class="text-sm font-semibold text-blue-600 hover:underline">
+      <h2 class="text-2xl font-bold text-slate-100">Currículum Vitae</h2>
+      <a href="assets/CV.pdf" download class="text-sm font-semibold text-blue-400 hover:text-blue-300 hover:underline">
         Descargar PDF →
       </a>
     </div>
-    <iframe src="assets/CV.pdf" class="w-full h-[650px] rounded-lg border border-slate-300 bg-white"></iframe>
+    <iframe src="assets/CV.pdf" class="w-full h-[650px] rounded-xl border border-slate-800 bg-slate-900"></iframe>
   </section>
 
-  <footer class="max-w-5xl mx-auto px-6 py-8 text-center text-sm text-slate-500 border-t border-slate-200">
-    Contacto: alberto_rodzav08@hotmail.com
+  <footer class="max-w-6xl mx-auto px-6 py-8 text-center text-sm text-slate-500 border-t border-slate-800/80">
+    Contacto: <a href="mailto:alberto_rodzav08@hotmail.com" class="text-slate-400 hover:text-blue-400 transition-colors">alberto_rodzav08@hotmail.com</a>
   </footer>
 
 </body>
